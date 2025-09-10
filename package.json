@@ -1,0 +1,53 @@
+{
+  "name": "pexels-search-images-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for searching images using Pexels API",
+  "main": "dist/index.js",
+  "bin": {
+    "pexels-search-images-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:tsc": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build",
+    "test": "node test/test.js",
+    "test:dev": "npm run dev"
+  },
+  "keywords": [
+    "mcp",
+    "pexels",
+    "images",
+    "search",
+    "api",
+    "typescript"
+  ],
+  "author": "Alex Craft",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pexels-search-images-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pexels-search-images-mcp/issues"
+  },
+  "homepage": "https://github.com/yourusername/pexels-search-images-mcp#readme"
+}
